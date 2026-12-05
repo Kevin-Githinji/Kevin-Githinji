@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Kevin Githinji
 
-<!--
-**Kevin-Githinji/Kevin-Githinji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer building scalable web systems that solve real operational problems.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Asset and dispatch tracking for a nationwide education programme: role-based workflows, real-time updates, audit trails and PDF reporting
+- Backend migration from a custom Express server to a Supabase-native stack (Postgres row-level security, RPCs, Edge Functions, Realtime), cut over to production with a tested rollback plan
+- Attendance, careers and payroll tools used by staff day to day
+
+## Tech
+
+JavaScript, TypeScript, React, Node.js, PostgreSQL, Supabase, Prisma, Vercel
+
+## Find me
+
+- Portfolio: https://portfolio.kevorahub.com
+- LinkedIn: https://www.linkedin.com/in/kevin-githinji
