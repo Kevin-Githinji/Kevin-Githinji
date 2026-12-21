@@ -15,4 +15,4 @@ JavaScript, TypeScript, React, Node.js, PostgreSQL, Supabase, Prisma, Vercel
 ## Find me
 
 - Portfolio: https://portfolio.kevorahub.com
-- LinkedIn: https://www.linkedin.com/in/kevin-githinji
+- LinkedIn: https://www.linkedin.com/in/kevin-githinji-2a1775251
